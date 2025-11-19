@@ -1,4 +1,4 @@
-# test
+# YVP Core JS Test
 
 To install dependencies:
 
@@ -6,10 +6,16 @@ To install dependencies:
 bun install
 ```
 
+Set up env variables:
+
+```bash
+cp .env .env.local
+```
+
 To run:
 
 ```bash
-bun run index.ts
+bun --env-file=.env.local run index.js
 ```
 
 This project was created using `bun init` in bun v1.3.2. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
